@@ -52,6 +52,17 @@ Tune your brain with binaural beats.
 
 🔗 [Try BAWD](https://bawd.pages.dev)
 
+### Feedbox — Chaotic Feedback Noise Box
+
+<a href="https://feedbox.pages.dev"><img src="img/feedbox-cover.png" alt="Feedbox Screenshot" width="600"></a>
+
+Two unstable generators feeding screaming filters and whole-path feedback, on a hex board of patchable CMOS modules.
+- Analog-computer, logic, and tone generators
+- Lunetta-style counters, shift registers, gates, and steps, normalled like an Arp 2600
+- Touch pads, random patches, and WAV recording
+
+🔗 [Try Feedbox](https://feedbox.pages.dev)
+
 ## About
 
 **Löwen Labs** is the audio research project of [David Lowenfels](https://github.com/dfl), a full-stack developer and DSP engineer based in Northumberland, UK.
