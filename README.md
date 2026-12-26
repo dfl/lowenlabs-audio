@@ -8,6 +8,17 @@ Experimental web-based audio plugins. Beta testing program for synthesizers and 
 
 ## Current Betas
 
+### Tanpura — Physically Modelled Indian Drone
+
+<a href="https://klangwerx.pages.dev/tanpura/"><img src="img/tanpura-cover.png" alt="Tanpura Screenshot" width="600"></a>
+
+A tanpura you can see and play. Let it drone while you sing or practise, or pluck the strings yourself and watch their harmonics move.
+- Modelled strings with the buzz of the jawari bridge
+- Named tunings, Sa from G2 to C4, and tap tempo
+- Surpeti reed drone, in English or Hindi
+
+🔗 [Try Tanpura](https://klangwerx.pages.dev/tanpura/)
+
 ### JungleBungler — Loop Slicer with a Speech Chip
 
 <a href="https://junglebungler.pages.dev"><img src="img/junglebungler-cover.png" alt="JungleBungler Screenshot" width="600"></a>
