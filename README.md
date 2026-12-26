@@ -63,6 +63,28 @@ Two unstable generators feeding screaming filters and whole-path feedback, on a 
 
 🔗 [Try Feedbox](https://feedbox.pages.dev)
 
+### JungleBungler — Loop Slicer with a Speech Chip
+
+<a href="https://junglebungler.pages.dev"><img src="img/junglebungler-cover.png" alt="JungleBungler Screenshot" width="600"></a>
+
+Drop in a drum loop. It gets cut into slices you can resequence, and played through a vintage speech chip, a granular voice, or a mix of both.
+- Step sequencer with 8 patterns and knob locks
+- Freeze, reverse, stutter, comb filter, and bitcrush
+- In the browser, or as a plugin for Mac, Windows, and Linux
+
+🔗 [Try JungleBungler](https://junglebungler.pages.dev)
+
+### Warp-10 — Warped LPC Vocoder
+
+<a href="https://warp-10.pages.dev"><img src="img/warp10-cover.png" alt="Warp-10 Screenshot" width="600"></a>
+
+A vocoder with warped LPC controls. Talk into your mic and play the voice from your keyboard.
+- Saw, square, or speech chip carrier, mono or poly
+- Warp and wah to bend the formants, X-Y pad
+- Plugin for Mac, Windows, and Linux
+
+🔗 [Download Warp-10](https://warp-10.pages.dev)
+
 ## About
 
 **Löwen Labs** is the audio research project of [David Lowenfels](https://github.com/dfl), a full-stack developer and DSP engineer based in Northumberland, UK.
